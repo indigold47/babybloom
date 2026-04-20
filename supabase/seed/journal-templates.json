@@ -1,0 +1,75 @@
+[
+  {
+    "title": "Monthly Update",
+    "sections": [
+      {"heading": "How big I am now", "placeholder_text": "Weight, height, clothing size..."},
+      {"heading": "New skills this month", "placeholder_text": "What new things can you do?"},
+      {"heading": "Favorite foods", "placeholder_text": "What do you love to eat?"},
+      {"heading": "Favorite toys and activities", "placeholder_text": "What keeps you entertained?"},
+      {"heading": "Sleep schedule", "placeholder_text": "Naps, bedtime, wake-ups..."},
+      {"heading": "Funniest moment", "placeholder_text": "What made us laugh this month?"}
+    ]
+  },
+  {
+    "title": "First Time!",
+    "sections": [
+      {"heading": "The milestone", "placeholder_text": "What happened for the first time?"},
+      {"heading": "How it happened", "placeholder_text": "Tell the story — where were you, what led up to it?"},
+      {"heading": "How I felt", "placeholder_text": "What emotions did you experience?"},
+      {"heading": "Who was there", "placeholder_text": "Who got to witness this moment?"}
+    ]
+  },
+  {
+    "title": "A Day in Our Life",
+    "sections": [
+      {"heading": "Morning", "placeholder_text": "Wake up, breakfast, morning activities..."},
+      {"heading": "Afternoon", "placeholder_text": "Naps, outings, playtime..."},
+      {"heading": "Evening", "placeholder_text": "Dinner, bath time, bedtime routine..."},
+      {"heading": "The best part of today", "placeholder_text": "What was your favorite moment?"}
+    ]
+  },
+  {
+    "title": "Letter for Your Birthday",
+    "sections": [
+      {"heading": "Dear baby", "placeholder_text": "Start your birthday letter..."},
+      {"heading": "This year you learned", "placeholder_text": "All the amazing things you can do now..."},
+      {"heading": "Your personality", "placeholder_text": "What makes you uniquely you?"},
+      {"heading": "My wish for your next year", "placeholder_text": "What I hope for you..."}
+    ]
+  },
+  {
+    "title": "Things You Love Right Now",
+    "sections": [
+      {"heading": "Foods", "placeholder_text": "Your current favorites..."},
+      {"heading": "Toys and games", "placeholder_text": "What you reach for first..."},
+      {"heading": "Songs and books", "placeholder_text": "What we play and read on repeat..."},
+      {"heading": "People", "placeholder_text": "Who makes you smile biggest..."},
+      {"heading": "Activities", "placeholder_text": "What you could do all day..."}
+    ]
+  },
+  {
+    "title": "Mama/Papa's Honest Check-In",
+    "sections": [
+      {"heading": "How I'm really feeling", "placeholder_text": "Be honest — no one else reads this..."},
+      {"heading": "What's been hard", "placeholder_text": "The struggles right now..."},
+      {"heading": "What's been beautiful", "placeholder_text": "The moments that make it worth it..."},
+      {"heading": "What I need", "placeholder_text": "From myself, from others, from life..."}
+    ]
+  },
+  {
+    "title": "Funny Things You Do",
+    "sections": [
+      {"heading": "The moment", "placeholder_text": "What hilarious thing happened?"},
+      {"heading": "Your reaction", "placeholder_text": "What did you do or say?"},
+      {"heading": "Our reaction", "placeholder_text": "How hard did we laugh?"}
+    ]
+  },
+  {
+    "title": "When You Were Sick",
+    "sections": [
+      {"heading": "What happened", "placeholder_text": "Symptoms, doctor visits..."},
+      {"heading": "How we got through it", "placeholder_text": "What helped, who helped..."},
+      {"heading": "What I want to remember", "placeholder_text": "The cuddles, the worry, the relief when you got better..."}
+    ]
+  }
+]

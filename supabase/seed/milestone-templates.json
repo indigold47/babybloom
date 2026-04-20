@@ -1,0 +1,258 @@
+[
+  {
+    "age_range_min_months": 0,
+    "age_range_max_months": 3,
+    "category": "physical",
+    "title": "Lifts head during tummy time",
+    "description": "When placed on their tummy, baby can lift their head and hold it up briefly. By 2 months, they should be able to hold their head at a 45-degree angle.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 0,
+    "age_range_max_months": 3,
+    "category": "physical",
+    "title": "Moves arms and legs",
+    "description": "Baby moves both arms and both legs, and movements become smoother and more purposeful over these first months.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 0,
+    "age_range_max_months": 3,
+    "category": "language",
+    "title": "Makes cooing sounds",
+    "description": "Baby begins making soft vowel sounds like 'ooh' and 'aah.' These cooing sounds are the earliest form of vocal communication.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 0,
+    "age_range_max_months": 3,
+    "category": "cognitive",
+    "title": "Watches faces closely",
+    "description": "Baby focuses on and shows interest in faces, especially the caregiver's face. They can see most clearly about 8-12 inches away.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 0,
+    "age_range_max_months": 3,
+    "category": "social",
+    "title": "First social smile",
+    "description": "Baby smiles at people in response to their voice or face, not just reflexively. This typically appears around 6-8 weeks and is a major social milestone.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 3,
+    "age_range_max_months": 6,
+    "category": "physical",
+    "title": "Rolls from tummy to back",
+    "description": "Baby can roll over from their stomach to their back. Rolling from back to tummy usually follows within a few weeks.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 3,
+    "age_range_max_months": 6,
+    "category": "physical",
+    "title": "Brings hands to mouth",
+    "description": "Baby can bring their hands together and to their mouth intentionally. They may start mouthing objects and their own fists.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 3,
+    "age_range_max_months": 6,
+    "category": "language",
+    "title": "Babbles with expression",
+    "description": "Baby begins making consonant-vowel combinations like 'ba,' 'ma,' and 'da.' Babbling starts to have the rhythm and tone of real conversation.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 3,
+    "age_range_max_months": 6,
+    "category": "cognitive",
+    "title": "Reaches for toys",
+    "description": "Baby reaches for and tries to grab toys or objects within their view. They begin to coordinate seeing something and moving their hand toward it.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 3,
+    "age_range_max_months": 6,
+    "category": "social",
+    "title": "Laughs out loud",
+    "description": "Baby laughs when interacting with caregivers, especially during peek-a-boo, tickling, or funny sounds. Laughter shows social engagement.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "category": "physical",
+    "title": "Sits without support",
+    "description": "Baby can sit on the floor without using their hands for support. They maintain balance and can turn to look at things while sitting.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "category": "physical",
+    "title": "Begins crawling",
+    "description": "Baby starts to move forward on hands and knees, or may scoot, army crawl, or roll to get where they want to go. Not all babies crawl — some skip to pulling up.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "category": "language",
+    "title": "Responds to own name",
+    "description": "Baby turns to look when their name is called. This shows they recognize their name and associate it with themselves.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "category": "cognitive",
+    "title": "Looks for hidden objects",
+    "description": "When a toy is partially hidden under a cloth, baby searches for it. This demonstrates emerging understanding of object permanence.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "category": "social",
+    "title": "Shows stranger anxiety",
+    "description": "Baby becomes wary or upset around unfamiliar people. This is a healthy sign of strong attachment to caregivers and the ability to distinguish familiar from unfamiliar faces.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 12,
+    "category": "physical",
+    "title": "Pulls to stand",
+    "description": "Baby pulls themselves up to a standing position using furniture for support. They may begin 'cruising' — walking while holding onto furniture.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 12,
+    "category": "physical",
+    "title": "Uses pincer grasp",
+    "description": "Baby picks up small objects between their thumb and index finger rather than raking with their whole hand. This precise grip is needed for self-feeding.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 12,
+    "category": "language",
+    "title": "Says first words",
+    "description": "Baby says one or two words like 'mama,' 'dada,' or 'uh-oh' with meaning. They use the word consistently to refer to the same person or thing.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 12,
+    "category": "cognitive",
+    "title": "Explores cause and effect",
+    "description": "Baby intentionally drops, throws, or bangs objects to see what happens. They repeat actions to confirm the result — understanding that their actions have consequences.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 12,
+    "category": "social",
+    "title": "Waves bye-bye",
+    "description": "Baby waves to say goodbye when prompted or when they see someone leaving. This shows understanding of a social gesture and its meaning.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 12,
+    "age_range_max_months": 18,
+    "category": "physical",
+    "title": "Walks independently",
+    "description": "Child takes several steps without holding onto anything. Early walking may be unsteady with frequent falls. Most children walk by 14-15 months.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 12,
+    "age_range_max_months": 18,
+    "category": "language",
+    "title": "Uses several single words",
+    "description": "Child uses 3 or more words regularly besides 'mama' and 'dada.' Words may not be perfectly pronounced but are used consistently and with meaning.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 12,
+    "age_range_max_months": 18,
+    "category": "cognitive",
+    "title": "Points to show interest",
+    "description": "Child points at things to show you something interesting, like an airplane or a dog. This 'joint attention' is a key social-cognitive milestone.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 12,
+    "age_range_max_months": 18,
+    "category": "social",
+    "title": "Imitates household activities",
+    "description": "Child pretends to use everyday objects — holds a phone to their ear, stirs with a spoon, or sweeps with a broom. This shows observational learning.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 18,
+    "age_range_max_months": 24,
+    "category": "physical",
+    "title": "Kicks a ball forward",
+    "description": "Child can kick a ball in a forward direction without holding onto anything. This requires balance on one foot, which is a significant gross motor skill.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 18,
+    "age_range_max_months": 24,
+    "category": "language",
+    "title": "Combines two words",
+    "description": "Child puts two words together to make simple phrases like 'more milk,' 'daddy go,' or 'big truck.' This marks the beginning of grammar.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 18,
+    "age_range_max_months": 24,
+    "category": "cognitive",
+    "title": "Follows two-step instructions",
+    "description": "Child can follow a two-step direction like 'Pick up the ball and give it to me.' This shows growing memory and language comprehension.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 18,
+    "age_range_max_months": 24,
+    "category": "social",
+    "title": "Shows defiant behavior",
+    "description": "Child says 'no' and resists requests. While challenging, this is a healthy sign of developing autonomy and self-identity.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 24,
+    "age_range_max_months": 36,
+    "category": "physical",
+    "title": "Runs and climbs well",
+    "description": "Child runs with better coordination and can climb on and off furniture and playground equipment without help. They may start jumping with both feet off the ground.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 24,
+    "age_range_max_months": 36,
+    "category": "language",
+    "title": "Uses 2-3 word sentences",
+    "description": "Child speaks in short sentences and can be understood by familiar adults most of the time. Vocabulary grows rapidly — often learning new words daily.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 24,
+    "age_range_max_months": 36,
+    "category": "cognitive",
+    "title": "Sorts shapes and colors",
+    "description": "Child can sort objects by shape or color and complete simple puzzles with 3-4 pieces. They name at least one color correctly.",
+    "source": "CDC"
+  },
+  {
+    "age_range_min_months": 24,
+    "age_range_max_months": 36,
+    "category": "social",
+    "title": "Engages in pretend play",
+    "description": "Child feeds a doll, talks on a toy phone, or acts out scenarios with toys. Pretend play shows imagination and understanding of social roles.",
+    "source": "CDC"
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {"prompt_text": "What's the funniest thing your baby did this week?", "theme": "humor"},
+  {"prompt_text": "What song do you find yourself singing most to your baby?", "theme": "memories"},
+  {"prompt_text": "What feature of yours do you see in your baby?", "theme": "memories"},
+  {"prompt_text": "What's been the hardest part of your week?", "theme": "feelings"},
+  {"prompt_text": "What moment made you feel most proud as a parent today?", "theme": "feelings"},
+  {"prompt_text": "What do you hope your baby remembers about this time?", "theme": "hopes"},
+  {"prompt_text": "What surprised you about parenthood this week?", "theme": "feelings"},
+  {"prompt_text": "Describe your morning routine in detail — the chaos and the calm.", "theme": "daily_life"},
+  {"prompt_text": "What's one thing you want to remember about today?", "theme": "memories"},
+  {"prompt_text": "What new food did your baby try recently? How did it go?", "theme": "daily_life"},
+  {"prompt_text": "What did you dream about for your life before your baby came along?", "theme": "hopes"},
+  {"prompt_text": "What's your baby's favorite toy right now and why do you think they love it?", "theme": "daily_life"},
+  {"prompt_text": "Who has been your biggest support as a parent? What did they do?", "theme": "feelings"},
+  {"prompt_text": "What's a skill your baby is working on right now?", "theme": "daily_life"},
+  {"prompt_text": "Write about a quiet moment you shared with your baby today.", "theme": "memories"},
+  {"prompt_text": "What kind of person do you hope your baby grows up to be?", "theme": "hopes"},
+  {"prompt_text": "What made you laugh out loud today?", "theme": "humor"},
+  {"prompt_text": "What's the most unexpected thing about being a parent?", "theme": "feelings"},
+  {"prompt_text": "Describe the look on your baby's face when they see you after being apart.", "theme": "memories"},
+  {"prompt_text": "If your baby could talk right now, what do you think they'd say to you?", "theme": "humor"}
+]

@@ -1,0 +1,403 @@
+[
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "meal_type": "breakfast",
+    "title": "Banana Oat Porridge",
+    "ingredients": [
+      {"name": "rolled oats", "amount": 30, "unit": "g", "category": "grain"},
+      {"name": "breast milk or formula", "amount": 120, "unit": "ml", "category": "dairy"},
+      {"name": "ripe banana", "amount": 0.5, "unit": "whole", "category": "fruit"}
+    ],
+    "instructions": "Cook oats in breast milk or formula over low heat for 3-4 minutes, stirring frequently. Mash banana and stir in. For puree: blend until smooth. For BLW: make thicker and serve as a preloaded spoon or spread on toast strips.",
+    "prep_time_minutes": 5,
+    "feeding_approach": ["puree", "blw", "combo"],
+    "allergens": ["gluten"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Oats provide iron and fiber. Banana adds natural sweetness and potassium.",
+    "tags": ["quick", "iron-rich"]
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "meal_type": "lunch",
+    "title": "Sweet Potato and Lentil Mash",
+    "ingredients": [
+      {"name": "sweet potato", "amount": 100, "unit": "g", "category": "vegetable"},
+      {"name": "red lentils", "amount": 30, "unit": "g", "category": "legume"},
+      {"name": "water", "amount": 200, "unit": "ml", "category": "liquid"},
+      {"name": "olive oil", "amount": 5, "unit": "ml", "category": "fat"}
+    ],
+    "instructions": "Peel and dice sweet potato. Rinse lentils. Simmer both in water for 15-20 minutes until very soft. Drain excess water, add olive oil, and mash to desired consistency. For BLW: form into small patties and pan-fry lightly.",
+    "prep_time_minutes": 25,
+    "feeding_approach": ["puree", "blw", "combo"],
+    "allergens": [],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Lentils are an excellent plant-based iron and protein source. Sweet potato provides vitamin A.",
+    "tags": ["iron-rich", "plant-based", "batch-cook"]
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "meal_type": "dinner",
+    "title": "First Chicken Puree",
+    "ingredients": [
+      {"name": "chicken breast", "amount": 60, "unit": "g", "category": "protein"},
+      {"name": "carrot", "amount": 50, "unit": "g", "category": "vegetable"},
+      {"name": "zucchini", "amount": 50, "unit": "g", "category": "vegetable"},
+      {"name": "water or low-sodium broth", "amount": 100, "unit": "ml", "category": "liquid"}
+    ],
+    "instructions": "Cut chicken into small pieces. Peel and dice carrot and zucchini. Steam or boil all together for 15 minutes until chicken is cooked through and vegetables are very tender. Blend with cooking liquid to desired smoothness. For BLW: shred chicken into thin strips and serve soft vegetables as finger foods.",
+    "prep_time_minutes": 20,
+    "feeding_approach": ["puree", "blw", "combo"],
+    "allergens": [],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Chicken provides iron and zinc, critical nutrients for babies starting at 6 months.",
+    "tags": ["iron-rich", "high-protein", "batch-cook"]
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 9,
+    "meal_type": "snack",
+    "title": "Avocado Spears",
+    "ingredients": [
+      {"name": "ripe avocado", "amount": 0.5, "unit": "whole", "category": "fruit"}
+    ],
+    "instructions": "Cut avocado into thick spear shapes (about the size of an adult finger). Leave some skin on the bottom as a grip, or roll in hemp seeds for texture. Serve immediately. For puree approach: mash with a fork and thin with breast milk if needed.",
+    "prep_time_minutes": 2,
+    "feeding_approach": ["blw", "puree"],
+    "allergens": [],
+    "freezer_friendly": false,
+    "batch_friendly": false,
+    "nutrition_notes": "Avocado provides healthy fats essential for brain development. Rich in folate and potassium.",
+    "tags": ["quick", "no-cook", "healthy-fats"]
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 12,
+    "meal_type": "breakfast",
+    "title": "Egg Yolk and Spinach Scramble",
+    "ingredients": [
+      {"name": "egg", "amount": 1, "unit": "whole", "category": "protein"},
+      {"name": "baby spinach", "amount": 15, "unit": "g", "category": "vegetable"},
+      {"name": "butter", "amount": 5, "unit": "g", "category": "fat"}
+    ],
+    "instructions": "Finely chop spinach. Melt butter in a non-stick pan over low heat. Whisk egg and pour into pan. Add spinach and cook gently, stirring to make very soft, small curds. Cook until egg is fully set. Let cool slightly. For younger babies, mash with a fork. For BLW, serve soft curds as finger food.",
+    "prep_time_minutes": 5,
+    "feeding_approach": ["blw", "combo"],
+    "allergens": ["egg", "dairy"],
+    "freezer_friendly": false,
+    "batch_friendly": false,
+    "nutrition_notes": "Eggs are a top allergen to introduce early. Excellent source of choline for brain development. Spinach adds iron.",
+    "tags": ["quick", "iron-rich", "allergen-intro"]
+  },
+  {
+    "age_range_min_months": 6,
+    "age_range_max_months": 12,
+    "meal_type": "lunch",
+    "title": "Peanut Butter Banana Toast Strips",
+    "ingredients": [
+      {"name": "bread (whole wheat)", "amount": 1, "unit": "slice", "category": "grain"},
+      {"name": "smooth peanut butter", "amount": 5, "unit": "g", "category": "nut butter"},
+      {"name": "ripe banana", "amount": 0.25, "unit": "whole", "category": "fruit"}
+    ],
+    "instructions": "Toast bread lightly. Spread a very thin layer of peanut butter (should not be thick or gloopy — thin enough to see bread through it). Mash banana and spread on top. Cut into finger-width strips. Important: never give thick globs of nut butter to babies as it is a choking hazard.",
+    "prep_time_minutes": 3,
+    "feeding_approach": ["blw"],
+    "allergens": ["gluten", "peanut"],
+    "freezer_friendly": false,
+    "batch_friendly": false,
+    "nutrition_notes": "Early peanut introduction (from 6 months) is recommended to reduce allergy risk per LEAP study findings.",
+    "tags": ["quick", "no-cook", "allergen-intro"]
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 12,
+    "meal_type": "dinner",
+    "title": "Mini Salmon and Veggie Cakes",
+    "ingredients": [
+      {"name": "canned salmon (boneless)", "amount": 100, "unit": "g", "category": "protein"},
+      {"name": "mashed potato", "amount": 80, "unit": "g", "category": "vegetable"},
+      {"name": "frozen peas", "amount": 30, "unit": "g", "category": "vegetable"},
+      {"name": "egg", "amount": 1, "unit": "whole", "category": "protein"},
+      {"name": "olive oil", "amount": 10, "unit": "ml", "category": "fat"}
+    ],
+    "instructions": "Drain salmon and flake, checking carefully for any bones. Cook and mash peas. Mix salmon, mashed potato, peas, and beaten egg. Form into small patties (baby palm-sized). Pan-fry in olive oil over medium heat for 3-4 minutes each side until golden and cooked through. Cool before serving.",
+    "prep_time_minutes": 20,
+    "feeding_approach": ["blw", "combo"],
+    "allergens": ["fish", "egg"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Salmon provides omega-3 DHA for brain development. Fish is a top allergen — introduce early.",
+    "tags": ["omega-3", "batch-cook", "allergen-intro"]
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 12,
+    "meal_type": "snack",
+    "title": "Yogurt and Berry Dip",
+    "ingredients": [
+      {"name": "plain whole milk yogurt", "amount": 60, "unit": "g", "category": "dairy"},
+      {"name": "blueberries", "amount": 30, "unit": "g", "category": "fruit"},
+      {"name": "rice cakes (unsalted)", "amount": 2, "unit": "whole", "category": "grain"}
+    ],
+    "instructions": "Smash blueberries with a fork (cut each in half first for safety). Mix into yogurt. Break rice cakes into manageable pieces for dipping, or serve yogurt on a preloaded spoon. Babies can dip the rice cake pieces into the yogurt mix.",
+    "prep_time_minutes": 3,
+    "feeding_approach": ["blw", "combo"],
+    "allergens": ["dairy"],
+    "freezer_friendly": false,
+    "batch_friendly": false,
+    "nutrition_notes": "Full-fat yogurt provides calcium and probiotics. Blueberries are rich in antioxidants.",
+    "tags": ["quick", "no-cook"]
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 18,
+    "meal_type": "breakfast",
+    "title": "Banana Pancakes (2 Ingredients)",
+    "ingredients": [
+      {"name": "ripe banana", "amount": 1, "unit": "whole", "category": "fruit"},
+      {"name": "egg", "amount": 1, "unit": "whole", "category": "protein"},
+      {"name": "coconut oil", "amount": 5, "unit": "ml", "category": "fat"}
+    ],
+    "instructions": "Mash banana thoroughly. Beat egg and mix into banana until combined. Heat coconut oil in a non-stick pan over medium-low heat. Drop small spoonfuls of batter (silver-dollar size). Cook 2 minutes per side until golden. These are delicate — flip gently. Serve warm. Can top with a thin smear of nut butter.",
+    "prep_time_minutes": 10,
+    "feeding_approach": ["blw"],
+    "allergens": ["egg"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "No added sugar — banana provides all the sweetness. Great source of potassium and protein from egg.",
+    "tags": ["no-added-sugar", "batch-cook"]
+  },
+  {
+    "age_range_min_months": 9,
+    "age_range_max_months": 18,
+    "meal_type": "lunch",
+    "title": "Veggie Mac and Cheese",
+    "ingredients": [
+      {"name": "small pasta (ditalini or orzo)", "amount": 50, "unit": "g", "category": "grain"},
+      {"name": "butternut squash", "amount": 80, "unit": "g", "category": "vegetable"},
+      {"name": "mild cheddar cheese", "amount": 20, "unit": "g", "category": "dairy"},
+      {"name": "butter", "amount": 5, "unit": "g", "category": "fat"},
+      {"name": "whole milk", "amount": 30, "unit": "ml", "category": "dairy"}
+    ],
+    "instructions": "Cook pasta according to package directions until very soft. Steam or roast butternut squash until tender (about 15 minutes). Blend squash with milk until smooth. Drain pasta, add squash sauce, grated cheese, and butter. Stir until cheese melts and everything is coated. For younger babies, mash pasta slightly with a fork.",
+    "prep_time_minutes": 20,
+    "feeding_approach": ["blw", "combo"],
+    "allergens": ["gluten", "dairy"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Hidden veggies boost vitamin A intake. Cheese adds calcium and protein.",
+    "tags": ["batch-cook", "hidden-veggies", "toddler-favorite"]
+  },
+  {
+    "age_range_min_months": 12,
+    "age_range_max_months": 24,
+    "meal_type": "dinner",
+    "title": "Mini Meatballs with Tomato Sauce",
+    "ingredients": [
+      {"name": "ground beef or turkey", "amount": 150, "unit": "g", "category": "protein"},
+      {"name": "breadcrumbs", "amount": 20, "unit": "g", "category": "grain"},
+      {"name": "egg", "amount": 1, "unit": "whole", "category": "protein"},
+      {"name": "grated zucchini", "amount": 40, "unit": "g", "category": "vegetable"},
+      {"name": "crushed tomatoes", "amount": 200, "unit": "ml", "category": "vegetable"},
+      {"name": "olive oil", "amount": 10, "unit": "ml", "category": "fat"}
+    ],
+    "instructions": "Mix ground meat, breadcrumbs, egg, and grated zucchini. Form into marble-sized balls. Heat olive oil in a pan and brown meatballs on all sides. Add crushed tomatoes, cover, and simmer for 15 minutes until cooked through. Cut each meatball in half before serving to reduce choking risk. Serve with soft pasta or bread.",
+    "prep_time_minutes": 30,
+    "feeding_approach": ["blw"],
+    "allergens": ["gluten", "egg"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Red meat is one of the best sources of heme iron and zinc for toddlers. Zucchini adds hidden nutrition.",
+    "tags": ["iron-rich", "batch-cook", "hidden-veggies"]
+  },
+  {
+    "age_range_min_months": 12,
+    "age_range_max_months": 24,
+    "meal_type": "snack",
+    "title": "Apple and Cheese Quesadilla Bites",
+    "ingredients": [
+      {"name": "flour tortilla (small)", "amount": 1, "unit": "whole", "category": "grain"},
+      {"name": "mild cheddar cheese", "amount": 20, "unit": "g", "category": "dairy"},
+      {"name": "apple", "amount": 0.25, "unit": "whole", "category": "fruit"}
+    ],
+    "instructions": "Peel and thinly slice apple. Sprinkle grated cheese on half the tortilla, lay apple slices on top, fold in half. Cook in a dry pan over medium heat for 2 minutes per side until cheese melts and tortilla is golden. Let cool, then cut into small triangles or strips.",
+    "prep_time_minutes": 7,
+    "feeding_approach": ["blw"],
+    "allergens": ["gluten", "dairy"],
+    "freezer_friendly": false,
+    "batch_friendly": false,
+    "nutrition_notes": "Combines protein and calcium from cheese with fiber from apple. A balanced snack.",
+    "tags": ["quick", "toddler-favorite"]
+  },
+  {
+    "age_range_min_months": 12,
+    "age_range_max_months": 24,
+    "meal_type": "breakfast",
+    "title": "Overnight Oats with Chia",
+    "ingredients": [
+      {"name": "rolled oats", "amount": 40, "unit": "g", "category": "grain"},
+      {"name": "whole milk", "amount": 100, "unit": "ml", "category": "dairy"},
+      {"name": "chia seeds", "amount": 5, "unit": "g", "category": "seed"},
+      {"name": "mashed strawberries", "amount": 30, "unit": "g", "category": "fruit"}
+    ],
+    "instructions": "Mix oats, milk, and chia seeds in a jar or container the night before. Refrigerate overnight. In the morning, stir well and top with mashed strawberries. The oats will be soft and pudding-like. Serve cold or warm briefly in the microwave. Adjust milk for thinner or thicker consistency.",
+    "prep_time_minutes": 5,
+    "feeding_approach": ["blw", "combo"],
+    "allergens": ["gluten", "dairy"],
+    "freezer_friendly": false,
+    "batch_friendly": true,
+    "nutrition_notes": "Chia seeds add omega-3s and fiber. Overnight prep means zero morning effort.",
+    "tags": ["make-ahead", "omega-3", "no-cook"]
+  },
+  {
+    "age_range_min_months": 12,
+    "age_range_max_months": 36,
+    "meal_type": "lunch",
+    "title": "Hummus and Veggie Wrap",
+    "ingredients": [
+      {"name": "flour tortilla (small)", "amount": 1, "unit": "whole", "category": "grain"},
+      {"name": "hummus", "amount": 30, "unit": "g", "category": "legume"},
+      {"name": "cucumber", "amount": 30, "unit": "g", "category": "vegetable"},
+      {"name": "grated carrot", "amount": 20, "unit": "g", "category": "vegetable"},
+      {"name": "avocado", "amount": 0.25, "unit": "whole", "category": "fruit"}
+    ],
+    "instructions": "Spread hummus evenly across the tortilla. Peel and finely dice cucumber. Spread mashed avocado and sprinkle cucumber and grated carrot on top. Roll up tightly and cut into small pinwheels (1-inch pieces). For younger toddlers, cut into strips instead of pinwheels.",
+    "prep_time_minutes": 5,
+    "feeding_approach": ["blw"],
+    "allergens": ["gluten", "sesame"],
+    "freezer_friendly": false,
+    "batch_friendly": false,
+    "nutrition_notes": "Chickpeas in hummus provide protein and iron. A balanced plant-based meal with healthy fats from avocado.",
+    "tags": ["quick", "no-cook", "plant-based"]
+  },
+  {
+    "age_range_min_months": 18,
+    "age_range_max_months": 36,
+    "meal_type": "dinner",
+    "title": "Simple Veggie Fried Rice",
+    "ingredients": [
+      {"name": "cooked rice", "amount": 100, "unit": "g", "category": "grain"},
+      {"name": "frozen peas and corn", "amount": 50, "unit": "g", "category": "vegetable"},
+      {"name": "egg", "amount": 1, "unit": "whole", "category": "protein"},
+      {"name": "soy sauce (low sodium)", "amount": 5, "unit": "ml", "category": "seasoning"},
+      {"name": "sesame oil", "amount": 5, "unit": "ml", "category": "fat"},
+      {"name": "carrot (diced small)", "amount": 30, "unit": "g", "category": "vegetable"}
+    ],
+    "instructions": "Heat sesame oil in a pan. Sauté diced carrot for 3 minutes. Add frozen peas and corn, cook 2 minutes. Push veggies to the side, scramble egg in the pan. Add cold cooked rice and soy sauce. Stir-fry everything together for 3-4 minutes. Let cool slightly before serving. Can add small pieces of cooked chicken or tofu for extra protein.",
+    "prep_time_minutes": 15,
+    "feeding_approach": ["blw"],
+    "allergens": ["egg", "soy", "sesame"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "A complete meal with carbs, protein, and vegetables. Use leftover rice for best texture.",
+    "tags": ["batch-cook", "use-leftovers", "toddler-favorite"]
+  },
+  {
+    "age_range_min_months": 18,
+    "age_range_max_months": 36,
+    "meal_type": "snack",
+    "title": "Frozen Yogurt Bark",
+    "ingredients": [
+      {"name": "plain Greek yogurt", "amount": 200, "unit": "g", "category": "dairy"},
+      {"name": "mixed berries", "amount": 50, "unit": "g", "category": "fruit"},
+      {"name": "granola (low sugar)", "amount": 15, "unit": "g", "category": "grain"}
+    ],
+    "instructions": "Line a small baking sheet with parchment paper. Spread yogurt in an even layer about 1/4 inch thick. Scatter halved berries and granola on top, pressing gently into the yogurt. Freeze for at least 2 hours until solid. Break into pieces. Serve immediately — it melts fast. Store extras in a freezer bag.",
+    "prep_time_minutes": 5,
+    "feeding_approach": ["blw"],
+    "allergens": ["dairy", "gluten"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Greek yogurt provides protein and probiotics. A great teething snack for warm days.",
+    "tags": ["make-ahead", "no-added-sugar", "teething"]
+  },
+  {
+    "age_range_min_months": 18,
+    "age_range_max_months": 36,
+    "meal_type": "breakfast",
+    "title": "French Toast Fingers",
+    "ingredients": [
+      {"name": "bread (whole wheat)", "amount": 2, "unit": "slices", "category": "grain"},
+      {"name": "egg", "amount": 1, "unit": "whole", "category": "protein"},
+      {"name": "whole milk", "amount": 30, "unit": "ml", "category": "dairy"},
+      {"name": "cinnamon", "amount": 1, "unit": "pinch", "category": "spice"},
+      {"name": "butter", "amount": 10, "unit": "g", "category": "fat"}
+    ],
+    "instructions": "Cut bread into thick finger-shaped strips. Whisk egg, milk, and cinnamon together. Dip each bread strip into egg mixture, coating all sides. Melt butter in a pan over medium heat. Cook strips 2 minutes each side until golden. Let cool. Serve with a thin smear of cream cheese or a side of mashed berries for dipping.",
+    "prep_time_minutes": 10,
+    "feeding_approach": ["blw"],
+    "allergens": ["gluten", "egg", "dairy"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Egg adds protein to make this more than just bread. Whole wheat provides fiber and B vitamins.",
+    "tags": ["batch-cook", "toddler-favorite"]
+  },
+  {
+    "age_range_min_months": 24,
+    "age_range_max_months": 36,
+    "meal_type": "lunch",
+    "title": "Pesto Pasta with Hidden Broccoli",
+    "ingredients": [
+      {"name": "small pasta (fusilli)", "amount": 60, "unit": "g", "category": "grain"},
+      {"name": "broccoli florets", "amount": 60, "unit": "g", "category": "vegetable"},
+      {"name": "fresh basil", "amount": 10, "unit": "g", "category": "herb"},
+      {"name": "parmesan cheese", "amount": 10, "unit": "g", "category": "dairy"},
+      {"name": "olive oil", "amount": 15, "unit": "ml", "category": "fat"},
+      {"name": "pine nuts or walnuts", "amount": 10, "unit": "g", "category": "nut"}
+    ],
+    "instructions": "Cook pasta and broccoli together in the same pot until both are very soft. Drain, reserving some cooking water. Blend broccoli, basil, nuts, parmesan, and olive oil into a pesto (add cooking water to thin). Toss with pasta. The green color looks like regular pesto — most toddlers won't notice the broccoli.",
+    "prep_time_minutes": 15,
+    "feeding_approach": ["blw"],
+    "allergens": ["gluten", "dairy", "tree nuts"],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Broccoli pesto is an excellent way to increase vegetable intake. Nuts add healthy fats and protein.",
+    "tags": ["hidden-veggies", "batch-cook", "toddler-favorite"]
+  },
+  {
+    "age_range_min_months": 24,
+    "age_range_max_months": 36,
+    "meal_type": "dinner",
+    "title": "Chicken and Sweet Potato Curry (Mild)",
+    "ingredients": [
+      {"name": "chicken thigh (boneless)", "amount": 100, "unit": "g", "category": "protein"},
+      {"name": "sweet potato", "amount": 100, "unit": "g", "category": "vegetable"},
+      {"name": "coconut milk", "amount": 100, "unit": "ml", "category": "liquid"},
+      {"name": "mild curry powder", "amount": 2, "unit": "g", "category": "spice"},
+      {"name": "frozen peas", "amount": 30, "unit": "g", "category": "vegetable"},
+      {"name": "cooked rice", "amount": 80, "unit": "g", "category": "grain"}
+    ],
+    "instructions": "Dice chicken and sweet potato into small cubes. Sauté chicken in a pot until browned. Add sweet potato, curry powder, and coconut milk. Simmer for 15 minutes until sweet potato is soft. Add peas and cook 2 more minutes. Serve over rice. Mash slightly for younger toddlers. Spice level should be very mild — add more as toddler gets used to flavors.",
+    "prep_time_minutes": 25,
+    "feeding_approach": ["blw"],
+    "allergens": [],
+    "freezer_friendly": true,
+    "batch_friendly": true,
+    "nutrition_notes": "Introducing mild spices early helps develop adventurous eating habits. Coconut milk adds healthy fats.",
+    "tags": ["batch-cook", "world-flavors"]
+  },
+  {
+    "age_range_min_months": 24,
+    "age_range_max_months": 36,
+    "meal_type": "snack",
+    "title": "Ants on a Log",
+    "ingredients": [
+      {"name": "celery stalk", "amount": 2, "unit": "whole", "category": "vegetable"},
+      {"name": "cream cheese or peanut butter", "amount": 20, "unit": "g", "category": "dairy"},
+      {"name": "raisins", "amount": 10, "unit": "g", "category": "fruit"}
+    ],
+    "instructions": "Wash celery and cut into 3-inch pieces. Fill the groove with cream cheese or a thin layer of peanut butter. Place raisins on top as the 'ants.' For younger toddlers, use softer fillings and cut celery shorter. Supervise carefully — celery strings can be tough to chew.",
+    "prep_time_minutes": 5,
+    "feeding_approach": ["blw"],
+    "allergens": ["dairy", "peanut"],
+    "freezer_friendly": false,
+    "batch_friendly": false,
+    "nutrition_notes": "A classic that combines crunch, protein, and natural sweetness. Celery provides fiber and water content.",
+    "tags": ["quick", "no-cook", "classic"]
+  }
+]
