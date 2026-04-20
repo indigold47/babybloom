@@ -1,9 +1,11 @@
 {
   "expo": {
-    "name": "babybloom",
+    "name": "BabyBloom",
     "slug": "babybloom",
     "version": "1.0.0",
+    "scheme": "babybloom",
     "orientation": "portrait",
+    "platforms": ["ios", "android"],
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
@@ -25,6 +27,14 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "@react-native-community/datetimepicker"
+    ],
+    "experiments": {
+      "typedRoutes": true
     }
   }
 }
