@@ -1,0 +1,43 @@
+import { useEffect } from 'react';
+import { Slot, useRouter, useSegments } from 'expo-router';
+import { useAuthStore } from '@/stores/authStore';
+import { useBabyStore } from '@/stores/babyStore';
+import { LoadingScreen } from '@/components/ui/LoadingScreen';
+
+export default function RootLayout() {
+  const { session, initialized, initialize } = useAuthStore();
+  const { babies, loading: babiesLoading, fetchBabies } = useBabyStore();
+  const segments = useSegments();
+  const router = useRouter();
+
+  useEffect(() => {
+    initialize();
+  }, []);
+
+  useEffect(() => {
+    if (session) {
+      fetchBabies();
+    }
+  }, [session]);
+
+  useEffect(() => {
+    if (!initialized || babiesLoading) return;
+
+    const inAuthGroup = segments[0] === '(auth)';
+    const inOnboardingGroup = segments[0] === '(onboarding)';
+
+    if (!session && !inAuthGroup) {
+      router.replace('/(auth)/login');
+    } else if (session && babies.length === 0 && !inOnboardingGroup) {
+      router.replace('/(onboarding)/baby-profile');
+    } else if (session && babies.length > 0 && (inAuthGroup || inOnboardingGroup)) {
+      router.replace('/(tabs)/activities');
+    }
+  }, [session, initialized, babies, babiesLoading, segments]);
+
+  if (!initialized || (session && babiesLoading)) {
+    return <LoadingScreen />;
+  }
+
+  return <Slot />;
+}
