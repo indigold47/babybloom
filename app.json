@@ -5,7 +5,10 @@
     "version": "1.0.0",
     "scheme": "babybloom",
     "orientation": "portrait",
-    "platforms": ["ios", "android"],
+    "platforms": [
+      "ios",
+      "android"
+    ],
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "newArchEnabled": true,
@@ -15,7 +18,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "BabyBloom needs microphone access so you can dictate journal entries.",
+        "NSSpeechRecognitionUsageDescription": "BabyBloom uses on-device speech recognition to transcribe journal entries."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -23,7 +30,10 @@
         "backgroundColor": "#ffffff"
       },
       "edgeToEdgeEnabled": true,
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.RECORD_AUDIO"
+      ]
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -31,7 +41,14 @@
     "plugins": [
       "expo-router",
       "expo-secure-store",
-      "@react-native-community/datetimepicker"
+      "@react-native-community/datetimepicker",
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "BabyBloom needs microphone access so you can dictate journal entries.",
+          "speechRecognitionPermission": "BabyBloom uses on-device speech recognition to transcribe journal entries."
+        }
+      ]
     ],
     "experiments": {
       "typedRoutes": true
