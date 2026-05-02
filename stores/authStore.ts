@@ -12,6 +12,7 @@ interface AuthState {
   signIn: (email: string, password: string) => Promise<{ error: string | null }>;
   signOut: () => Promise<void>;
   resetPassword: (email: string) => Promise<{ error: string | null }>;
+  updatePassword: (password: string) => Promise<{ error: string | null }>;
 }
 
 export const useAuthStore = create<AuthState>((set) => ({
@@ -20,8 +21,18 @@ export const useAuthStore = create<AuthState>((set) => ({
   initialized: false,
 
   initialize: async () => {
-    const { data: { session } } = await supabase.auth.getSession();
-    set({ session, user: session?.user ?? null, initialized: true });
+    try {
+      const { data: { session }, error } = await supabase.auth.getSession();
+      if (error) {
+        await supabase.auth.signOut();
+        set({ session: null, user: null, initialized: true });
+      } else {
+        set({ session, user: session?.user ?? null, initialized: true });
+      }
+    } catch {
+      await supabase.auth.signOut();
+      set({ session: null, user: null, initialized: true });
+    }
 
     supabase.auth.onAuthStateChange((_event, session) => {
       set({ session, user: session?.user ?? null });
@@ -46,7 +57,15 @@ export const useAuthStore = create<AuthState>((set) => ({
   },
 
   resetPassword: async (email) => {
-    const { error } = await supabase.auth.resetPasswordForEmail(email);
+    const { error } = await supabase.auth.resetPasswordForEmail(email, {
+      redirectTo: 'babybloom://reset-password',
+    });
+    if (error) return { error: error.message };
+    return { error: null };
+  },
+
+  updatePassword: async (password) => {
+    const { error } = await supabase.auth.updateUser({ password });
     if (error) return { error: error.message };
     return { error: null };
   },
