@@ -81,19 +81,23 @@ export default function GroceryListScreen() {
         contentContainerStyle={styles.scrollContent}
         showsVerticalScrollIndicator={false}
       >
-        {sections.map((section) => {
-          const sectionItems = items.filter((i) => i.section === section);
-          const startIndex = items.findIndex((i) => i.section === section);
-          return (
-            <GrocerySectionComponent
-              key={section}
-              section={section}
-              items={sectionItems}
-              startIndex={startIndex >= 0 ? startIndex : 0}
-              onToggle={toggleGroceryItem}
-            />
-          );
-        })}
+        {(() => {
+          let runningIndex = 0;
+          return sections.map((section) => {
+            const sectionItems = items.filter((i) => i.section === section);
+            const startIndex = runningIndex;
+            runningIndex += sectionItems.length;
+            return (
+              <GrocerySectionComponent
+                key={section}
+                section={section}
+                items={sectionItems}
+                startIndex={startIndex}
+                onToggle={toggleGroceryItem}
+              />
+            );
+          });
+        })()}
       </ScrollView>
 
       <View style={styles.addButtonContainer}>
