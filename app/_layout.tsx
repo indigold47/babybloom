@@ -32,7 +32,7 @@ export default function RootLayout() {
         router.replace('/(auth)/login');
       } else if (session && babies.length === 0 && !inOnboardingGroup) {
         router.replace('/(onboarding)/baby-profile');
-      } else if (session && babies.length > 0 && (inAuthGroup || inOnboardingGroup)) {
+      } else if (session && babies.length > 0 && segments.length === 0) {
         router.replace('/(tabs)/activities');
       }
     }, 0);
