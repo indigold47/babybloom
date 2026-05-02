@@ -178,8 +178,8 @@ export default function MilestonesScreen() {
             onAchieveTemplate={async (template, date, notes) => {
               await markTemplateAchieved(
                 activeBaby.id,
-                template.category as MilestoneCategory,
                 template.id,
+                template.category as MilestoneCategory,
                 template.title,
                 date,
                 notes
