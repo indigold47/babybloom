@@ -165,27 +165,30 @@ describe('getCurrentWeekStart', () => {
 });
 
 describe('getAllMealIdsFromPlan', () => {
-  it('collects all unique meal IDs', () => {
+  it('collects unique meal IDs, deduplicating cross-day repeats', () => {
     const meals: MealPlanMeals = {
       days: [
         {
           date: '2026-04-13',
           breakfast_id: 'a',
           lunch_id: 'b',
-          dinner_id: 'c',
+          dinner_id: 'c', // 'c' repeated across days
           snack_id: 'd',
         },
         {
           date: '2026-04-14',
           breakfast_id: 'e',
           lunch_id: 'f',
-          dinner_id: 'c',
+          dinner_id: 'c', // duplicate
           snack_id: 'g',
         },
       ],
       prep_day: null,
     };
     const ids = getAllMealIdsFromPlan(meals);
+    // 8 slots but 'c' appears twice → 7 unique IDs
     expect(ids).toHaveLength(7);
+    // Verify deduplication explicitly
+    expect(ids.filter((id) => id === 'c')).toHaveLength(1);
   });
 });

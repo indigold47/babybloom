@@ -150,6 +150,8 @@ function pickMeal(
   });
 
   if (available.length === 0) {
+    // Soft constraint: if no protein-diverse meal is available, relax the constraint.
+    // With a full library (390+ meals) this fallback is rarely hit.
     available = candidates.filter((m) => !usedMealIds.has(m.id));
   }
 
@@ -335,12 +337,17 @@ export function generateMealPlan(input: MealPlanInput): MealPlanMeals {
 
   for (let i = 0; i < DAYS_IN_PLAN; i++) {
     const date = format(addDays(weekStart, i), 'yyyy-MM-dd');
-    const { picks } = buildDay(grouped, usedMealIds, isBatch);
+    const { picks, valid } = buildDay(grouped, usedMealIds, isBatch);
+    if (!valid) {
+      console.warn(`[mealPlanGeneration] Could not fill all meal slots for day ${i + 1}. Library may be too small.`);
+    }
     rawDays.push({ date, meals: picks });
   }
 
   const orderedDays = isBatch ? clusterByIngredientOverlap(rawDays) : rawDays;
 
+  // Note: unfillable slots fall back to '' (empty string). Consumers should treat '' as "no meal".
+  // With a full library this should not occur in practice.
   const days: MealPlanDay[] = orderedDays.map((day) => ({
     date: day.date,
     breakfast_id: day.meals.breakfast?.id ?? '',
