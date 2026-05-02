@@ -1,8 +1,41 @@
-import { MMKV } from 'react-native-mmkv';
+// MMKV requires native modules — fall back to in-memory storage for Expo Go.
+// In production builds (expo prebuild), MMKV will be used automatically.
 
-export const storage = new MMKV({
-  id: 'babybloom-storage',
-});
+interface StorageAdapter {
+  getString(key: string): string | undefined;
+  getNumber(key: string): number | undefined;
+  getBoolean(key: string): boolean | undefined;
+  set(key: string, value: string | number | boolean): void;
+  delete(key: string): void;
+}
+
+function createStorage(): StorageAdapter {
+  try {
+    const { MMKV } = require('react-native-mmkv');
+    return new MMKV({ id: 'babybloom-storage' });
+  } catch {
+    // Fallback: in-memory storage for Expo Go
+    const map = new Map<string, string | number | boolean>();
+    return {
+      getString: (key) => {
+        const v = map.get(key);
+        return typeof v === 'string' ? v : undefined;
+      },
+      getNumber: (key) => {
+        const v = map.get(key);
+        return typeof v === 'number' ? v : undefined;
+      },
+      getBoolean: (key) => {
+        const v = map.get(key);
+        return typeof v === 'boolean' ? v : undefined;
+      },
+      set: (key, value) => map.set(key, value),
+      delete: (key) => map.delete(key),
+    };
+  }
+}
+
+export const storage = createStorage();
 
 // Typed helpers for content library cache
 export const ContentCache = {

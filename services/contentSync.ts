@@ -42,11 +42,14 @@ const TABLE_CACHE_MAP: Record<ContentTable, {
   },
 };
 
+const TABLES_WITHOUT_IS_ACTIVE = new Set<ContentTable>(['milestone_templates']);
+
 async function fetchAndCache(table: ContentTable): Promise<void> {
-  const { data, error } = await supabase
-    .from(table)
-    .select('*')
-    .eq('is_active', true);
+  let query = supabase.from(table).select('*');
+  if (!TABLES_WITHOUT_IS_ACTIVE.has(table)) {
+    query = query.eq('is_active', true);
+  }
+  const { data, error } = await query;
 
   if (error || !data) {
     console.error(`Failed to sync ${table}:`, error?.message);

@@ -26,13 +26,18 @@ export default function RootLayout() {
     const inAuthGroup = segments[0] === '(auth)';
     const inOnboardingGroup = segments[0] === '(onboarding)';
 
-    if (!session && !inAuthGroup) {
-      router.replace('/(auth)/login');
-    } else if (session && babies.length === 0 && !inOnboardingGroup) {
-      router.replace('/(onboarding)/baby-profile');
-    } else if (session && babies.length > 0 && (inAuthGroup || inOnboardingGroup)) {
-      router.replace('/(tabs)/activities');
-    }
+    // Defer navigation to next tick so route groups are mounted
+    const timeout = setTimeout(() => {
+      if (!session && !inAuthGroup) {
+        router.replace('/(auth)/login');
+      } else if (session && babies.length === 0 && !inOnboardingGroup) {
+        router.replace('/(onboarding)/baby-profile');
+      } else if (session && babies.length > 0 && (inAuthGroup || inOnboardingGroup)) {
+        router.replace('/(tabs)/activities');
+      }
+    }, 0);
+
+    return () => clearTimeout(timeout);
   }, [session, initialized, babies, babiesLoading, segments]);
 
   if (!initialized || (session && babiesLoading)) {

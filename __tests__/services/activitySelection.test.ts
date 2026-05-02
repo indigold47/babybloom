@@ -1,3 +1,7 @@
+// Mock Supabase and contentSync so the module can load without native dependencies
+jest.mock('@/lib/supabase', () => ({ supabase: { from: jest.fn() } }));
+jest.mock('@/services/contentSync', () => ({ getCachedActivities: jest.fn(() => []) }));
+
 import { _testExports } from '@/services/activitySelection';
 import { FocusArea, Difficulty, ActivityTemplate, ActivityLog } from '@/types/database';
 
