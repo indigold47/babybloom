@@ -145,7 +145,7 @@ export default function EditBabyScreen() {
         <Text style={styles.sectionLabel}>DATE OF BIRTH</Text>
         <TouchableOpacity
           onPress={() => setShowDatePicker(true)}
-          style={styles.input}
+          style={styles.datePickerButton}
         >
           <Text style={styles.inputText}>{format(dob, 'MMMM d, yyyy')}</Text>
         </TouchableOpacity>
@@ -251,6 +251,15 @@ const styles = StyleSheet.create({
     borderWidth: 1,
     borderColor: Colors.border,
     backgroundColor: Colors.surface,
+  },
+  datePickerButton: {
+    paddingHorizontal: 14,
+    paddingVertical: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: Colors.border,
+    backgroundColor: Colors.surface,
+    justifyContent: 'center' as const,
   },
   inputText: {
     ...Typography.body,

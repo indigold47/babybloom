@@ -17,7 +17,7 @@ export const PREMIUM_FEATURES: readonly PremiumFeature[] = [
     icon: 'restaurant-outline',
     title: 'Custom meal plans',
     description:
-      'Get a personalized weekly plan built around your baby's allergies, preferences, and schedule.',
+      "Get a personalized weekly plan built around your baby's allergies, preferences, and schedule.",
   },
   {
     icon: 'swap-horizontal-outline',

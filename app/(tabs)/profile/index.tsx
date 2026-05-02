@@ -131,8 +131,8 @@ export default function ProfileScreen() {
             <View style={styles.unitsControl}>
               <SegmentedControl<Units>
                 options={[
-                  { label: 'Imperial', value: 'imperial' },
-                  { label: 'Metric', value: 'metric' },
+                  { id: 'imperial', label: 'Imperial' },
+                  { id: 'metric', label: 'Metric' },
                 ]}
                 value={units}
                 onChange={handleUnitsChange}
