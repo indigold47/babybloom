@@ -20,7 +20,8 @@ import {
   getAllMealIdsFromPlan,
   MealPlanInput,
 } from '@/services/mealPlanGeneration';
-import { aggregateGroceryList } from '@/services/groceryAggregation';
+import { addDays, format, parseISO } from 'date-fns';
+import { aggregateGroceryList, GrocerySection } from '@/services/groceryAggregation';
 import { getCachedMeals } from '@/services/contentSync';
 import { getAgeInMonths } from '@/lib/utils';
 
@@ -51,7 +52,7 @@ interface MealState {
   generatePlan: (style: MealPlanStyle) => Promise<{ error: string | null }>;
   fetchGroceryList: (mealPlanId: string) => Promise<void>;
   toggleGroceryItem: (index: number) => Promise<void>;
-  addGroceryItem: (name: string, section?: string) => Promise<void>;
+  addGroceryItem: (name: string, section?: GrocerySection) => Promise<void>;
 
   // Swap
   loadSwapAlternatives: (
@@ -139,8 +140,7 @@ export const useMealStore = create<MealState>((set, get) => ({
     const baby = useBabyStore.getState().activeBaby;
     if (!baby) return { error: 'No active baby' };
 
-    const input = getBabyInput();
-    if (!input) return { error: 'No active baby' };
+    const input = getBabyInput()!;
 
     set({ generating: true });
 
@@ -243,7 +243,7 @@ export const useMealStore = create<MealState>((set, get) => ({
     }
   },
 
-  addGroceryItem: async (name: string, section: string = 'Other') => {
+  addGroceryItem: async (name: string, section: GrocerySection = 'Other') => {
     const { groceryList } = get();
     if (!groceryList) return;
 
@@ -341,7 +341,11 @@ export const useMealStore = create<MealState>((set, get) => ({
         .update({ items: newGroceryItems })
         .eq('id', groceryList.id);
 
-      if (!groceryError) {
+      if (groceryError) {
+        console.error('Failed to update grocery list after swap:', groceryError.message);
+        // Re-fetch to get the current state from Supabase
+        await get().fetchGroceryList(activePlan.id);
+      } else {
         set({
           groceryList: { ...groceryList, items: newGroceryItems },
         });
@@ -382,14 +386,10 @@ export const useMealStore = create<MealState>((set, get) => ({
     const weekStart = getCurrentWeekStart();
 
     // Rewrite dates on the days to match current week
-    const reusedDays: MealPlanDay[] = plan.meals.days.map((day, i) => {
-      const date = new Date(weekStart);
-      date.setDate(date.getDate() + i);
-      return {
-        ...day,
-        date: date.toISOString().split('T')[0],
-      };
-    });
+    const reusedDays: MealPlanDay[] = plan.meals.days.map((day, i) => ({
+      ...day,
+      date: format(addDays(parseISO(weekStart), i), 'yyyy-MM-dd'),
+    }));
 
     const reusedMeals: MealPlanMeals = {
       days: reusedDays,
