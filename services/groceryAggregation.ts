@@ -54,11 +54,14 @@ const PLURAL_RULES: [RegExp, string][] = [
 function normalizeName(name: string): string {
   let normalized = name.toLowerCase().trim();
 
+  // Normalize hyphens to spaces so word-boundary matching works on hyphenated modifiers
+  normalized = normalized.replace(/-/g, ' ');
+
   const modifiers = [
     'fresh', 'organic', 'chopped', 'diced', 'sliced', 'minced', 'grated',
     'shredded', 'cooked', 'raw', 'ripe', 'frozen', 'canned', 'dried',
     'whole', 'ground', 'boneless', 'skinless', 'unsalted', 'salted',
-    'low-sodium', 'large', 'medium', 'small',
+    'low sodium', 'large', 'medium', 'small',
   ];
 
   for (const mod of modifiers) {
@@ -103,6 +106,8 @@ export function aggregateGroceryList(planMeals: MealPlanMeals): GroceryItem[] {
   const allIngredients: { ingredient: Ingredient; section: GrocerySection }[] = [];
 
   for (const day of planMeals.days) {
+    // filter(Boolean) handles '' empty string IDs from the plan generator
+    // (unfillable slots fall back to '' rather than null)
     const mealIds = [
       day.breakfast_id,
       day.lunch_id,
@@ -132,6 +137,8 @@ export function aggregateGroceryList(planMeals: MealPlanMeals): GroceryItem[] {
     if (aggregated.has(key)) {
       const existing = aggregated.get(key)!;
       existing.amount += ingredient.amount;
+      // Display name keeps the first-seen value on collision (e.g., "Chicken breast" wins over
+      // "Chopped chicken breast"). This is intentional — the shopper sees a consistent name.
     } else {
       aggregated.set(key, {
         normalizedName: normalized,
@@ -164,7 +171,7 @@ export function aggregateGroceryList(planMeals: MealPlanMeals): GroceryItem[] {
   return items;
 }
 
-export function getGrocerySections(items: GroceryItem[]): string[] {
+export function getGrocerySections(items: GroceryItem[]): GrocerySection[] {
   const sections = new Set(items.map((i) => i.section));
   return GROCERY_SECTIONS.filter((s) => sections.has(s));
 }
