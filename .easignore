@@ -1,0 +1,5 @@
+.env
+.env.local
+.env*.local
+supabase/seed/
+node_modules/

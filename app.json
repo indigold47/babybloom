@@ -15,19 +15,23 @@
     "splash": {
       "image": "./assets/splash-icon.png",
       "resizeMode": "contain",
-      "backgroundColor": "#ffffff"
+      "backgroundColor": "#FFF9F0"
     },
     "ios": {
       "supportsTablet": true,
+      "bundleIdentifier": "app.babybloom.ios",
+      "buildNumber": "1",
       "infoPlist": {
         "NSMicrophoneUsageDescription": "BabyBloom needs microphone access so you can dictate journal entries.",
         "NSSpeechRecognitionUsageDescription": "BabyBloom uses on-device speech recognition to transcribe journal entries."
       }
     },
     "android": {
+      "package": "app.babybloom.android",
+      "versionCode": 1,
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
-        "backgroundColor": "#ffffff"
+        "backgroundColor": "#FFF9F0"
       },
       "edgeToEdgeEnabled": true,
       "predictiveBackGestureEnabled": false,
@@ -48,7 +52,8 @@
           "microphonePermission": "BabyBloom needs microphone access so you can dictate journal entries.",
           "speechRecognitionPermission": "BabyBloom uses on-device speech recognition to transcribe journal entries."
         }
-      ]
+      ],
+      "@sentry/react-native"
     ],
     "experiments": {
       "typedRoutes": true

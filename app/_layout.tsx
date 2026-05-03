@@ -1,8 +1,17 @@
 import { useEffect } from 'react';
 import { Slot, useRouter, useSegments } from 'expo-router';
+import * as Sentry from '@sentry/react-native';
 import { useAuthStore } from '@/stores/authStore';
 import { useBabyStore } from '@/stores/babyStore';
 import { LoadingScreen } from '@/components/ui/LoadingScreen';
+
+if (process.env.EXPO_PUBLIC_SENTRY_DSN) {
+  Sentry.init({
+    dsn: process.env.EXPO_PUBLIC_SENTRY_DSN,
+    environment: __DEV__ ? 'development' : 'production',
+    tracesSampleRate: 0.2,
+  });
+}
 
 export default function RootLayout() {
   const { session, initialized, initialize } = useAuthStore();
